@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(0,0,0,0.5);
+}
+
+.navbar a {
+  color: #00c6ff;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+/* CENTER FORM */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 85vh;
+}
+
+.form-box {
+  width: 320px;
+  padding: 30px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+}
+
+/* INPUT */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #00c6ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* DASHBOARD */
+.container {
+  width: 80%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+.post-card {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
